@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>signup</title>
+
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="container py-5">
+        <div
+          class="login-box my-5 w-100 mx-auto shadow-lg p-5 d-flex flex-column justify-content-center align-items-center"
+        >
+          <h1 class="text-center">Smart Login System</h1>
+          <input
+            class="my-3 form-control w-100"
+            type="text"
+            placeholder="Name"
+            id="name-signup"
+          />
+          <input
+            class="my-3 form-control w-100"
+            type="email"
+            placeholder="Email"
+            id="email-signup"
+          />
+          <input
+            class="my-3 form-control w-100"
+            type="password"
+            placeholder="Password"
+            id="password-signup"
+          />
+          <p class="text-danger d-none" id="email-message">
+            <i class="fas fa-exclamation-triangle"></i> Email already exists
+          </p>
+          <p class="text-danger d-none" id="email-alert">
+            <i class="fas fa-exclamation-circle"></i> This is not a valid email
+          </p>
+          <p class="text-danger d-none" id="password-message">
+            <i class="fas fa-lock"></i> Password must be >4 chars, include
+            uppercase, lowercase & number.
+          </p>
+          <p class="text-danger d-none" id="name-message">
+            <i class="fas fa-user-times"></i> Name must be at least 2 characters
+          </p>
+          <p class="text-success d-none" id="success-message">
+            <i class="fas fa-check-circle"></i> Success! Redirecting...
+          </p>
+          <button
+            class="btn btn-outline-info p-2 rounded w-100 mt-3"
+            onclick="adduser()"
+          >
+            Sign Up
+          </button>
+          <p class="text-center my-3">
+            Already have an account? <a href="../index.html">Log In</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/signup.js"></script>
+  </body>
+</html>
